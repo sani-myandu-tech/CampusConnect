@@ -203,9 +203,9 @@ docker exec -it campusconnect_api sh
 
 ## 📞 Contact
 
-**Email:** hello@campusconnect.co.za  
+**Email:** lungisanimnyandu485@gmail.com 
 **Phone / WhatsApp:** +27 72 336 4757
 
 ---
 
-*Built with ❤️ for South African students.*
+
