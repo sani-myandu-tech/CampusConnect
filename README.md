@@ -21,18 +21,18 @@
 ### Prerequisites
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and running
 
-### 1 — Clone / unzip the project
+### 1. Clone / unzip the project
 ```bash
 cd campusconnect
 ```
 
-### 2 — Configure environment variables
+### 2. Configure environment variables
 ```bash
 cp .env.example .env
 ```
 Then edit `.env` and set a real `DB_PASSWORD` and `JWT_SECRET`. This file is gitignored and never committed — both Docker Compose and the backend read from it.
 
-### 3 — Build and start all services
+### 3. Build and start all services
 ```bash
 docker compose up --build
 ```
@@ -42,7 +42,7 @@ This will:
 - Build and start the Node.js API
 - Start Nginx serving the frontend
 
-### 4 — Open in browser
+### 4. Open in browser
 ```
 http://localhost
 ```
